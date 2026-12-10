@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>G005 汉东省人民放射RIS系统 v3.0.6.21-1 · 收尾(导出格式/打印/条码/端点)</title>
+    <title>G005 汉东省人民放射RIS系统 v3.0.6.21-2 · 收尾(导出格式/打印/条码/端点)</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%231e40af'/%3E%3Cpath d='M12 7v5l3 3' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
     <script>
       // G005 RIS v3.0.6.11-6 - 完整版部署验证
       window.__errors = [];
-      window.__appVersion = '3.0.6.21-1';
+      window.__appVersion = '3.0.6.21-2';
       window.__bootStart = Date.now();
 
       // SPA redirect for GitHub Pages 404.html trick
@@ -22,13 +22,13 @@
 
       function dumpError(label, e) {
         try {
-          // ��ȡ ErrorEvent ����ʵ��??
+          // 读取 ErrorEvent 的真实错误对象，兼容不同事件字段
           var realErr = e && e.error ? e.error : (e && e.reason ? e.reason : e);
           var msg = (realErr && realErr.message) ? realErr.message : (typeof realErr === 'string' ? realErr : 'unknown');
           var fn = (e && e.filename) || (realErr && realErr.fileName) || '';
           var ln = (e && e.lineno) || (realErr && realErr.lineNumber) || '';
           var stack = (realErr && realErr.stack) || '';
-          // ��ϸ����: �г� e ����??keys
+          // 严格过滤：只枚举 e 自身的 keys（避免原型链污染日志）
           var eKeys = [];
           try { for (var k in e) eKeys.push(k + '=' + String(e[k]).substring(0, 80)); } catch(_) {}
           console.error('[v3.0.6.11-6] ' + label + ':', {msg, fn, ln, stack, eKeys: eKeys.join('|')});
@@ -36,9 +36,9 @@
       }
 
       window.addEventListener('error', function(e) {
-        // ���˵�����������
+        // 忽略资源加载错误（图片/样式表失败不影响功能）
         if (e && e.target && (e.target instanceof HTMLImageElement || e.target instanceof HTMLLinkElement)) {
-          return; // ͼƬ/��Դ����ʧ��,��Ӱ�칦??
+          return; // 图片/资源加载失败，不影响功能
         }
         dumpError('window.error', e);
         var realErr = e && e.error ? e.error : e;
@@ -58,7 +58,7 @@
         });
       });
     </script>
-    <script type="module" crossorigin src="/g005-radiology-ris/assets/index-D0QA7WoF.js"></script>
+    <script type="module" crossorigin src="/g005-radiology-ris/assets/index-BOD-AEXA.js"></script>
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/sentry-vendor-U5dFC_ru.js">
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/react-vendor-QpL_P8OJ.js">
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/antd-icons-vendor-CtJmthJC.js">
@@ -67,18 +67,18 @@
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/i18n-vendor-BKEvbXEV.js">
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/utils-vendor-C9wnWHtG.js">
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/lucide-vendor-BtK-HjAM.js">
-    <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/i18n-app-vrKqHAia.js">
-    <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/api-services-DZAtXTXV.js">
+    <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/i18n-app-C95cL1lt.js">
+    <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/api-services-AMkj1Lcd.js">
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/exceljs-vendor-CWeRifsS.js">
     <link rel="modulepreload" crossorigin href="/g005-radiology-ris/assets/docx-vendor-BWOJPzVw.js">
     <link rel="stylesheet" crossorigin href="/g005-radiology-ris/assets/index-C3H0Xm1J.css">
   <link rel="manifest" href="/g005-radiology-ris/manifest.webmanifest"></head>
   <body>
-    <noscript>JavaScript δ���ã������� JavaScript ��ˢ��ҳ�档</noscript>
-    <div id="loading-placeholder" role="status" aria-live="polite" aria-busy="true" aria-label="ϵͳ������" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0f172a;color:#94a3b8;font-family:sans-serif;font-size:14px;z-index:9999">
+    <noscript>JavaScript 未启用，请启用 JavaScript 后刷新页面。</noscript>
+    <div id="loading-placeholder" role="status" aria-live="polite" aria-busy="true" aria-label="系统加载中" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0f172a;color:#94a3b8;font-family:sans-serif;font-size:14px;z-index:9999">
       <div style="text-align:center">
         <div style="width:32px;height:32px;margin:0 auto 12px;border:3px solid #334155;border-top-color:#3b82f6;border-radius:50%;animation:spin-l 0.8s linear infinite"></div>
-        <div>ϵͳ������...</div>
+        <div>系统加载中...</div>
         <style>@keyframes spin-l{to{transform:rotate(360deg)}}</style>
       </div>
     </div>
