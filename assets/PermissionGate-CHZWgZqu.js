@@ -1,1 +1,0 @@
-import{j as r}from"./react-vendor-QpL_P8OJ.js";import{b as a}from"./index-BOD-AEXA.js";function u({permission:t,fallback:s=null,children:n}){const{can:e}=a();return t?e(t)?r.jsx(r.Fragment,{children:n}):r.jsx(r.Fragment,{children:s}):r.jsx(r.Fragment,{children:n})}export{u as P};
