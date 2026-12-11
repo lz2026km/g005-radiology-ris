@@ -1,0 +1,1 @@
+import{s}from"./index-D7XYUlTy.js";let e=Date.now();const o="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",c=(t="ID")=>{e++;const r=e.toString(36).toUpperCase(),n=Array.from({length:4},(i,a)=>o[Math.floor(s(`simulation-store:${e}:${a}`)*o.length)]).join("");return`${t}-${r}-${n}`},g=(t=new Date)=>t.toISOString().slice(0,10);export{g as f,c as g};
