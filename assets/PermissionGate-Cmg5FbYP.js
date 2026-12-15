@@ -1,0 +1,1 @@
+import{j as r}from"./react-vendor-Bcv4Fr3A.js";import{b as a}from"./index-Q8uKkw77.js";function u({permission:t,fallback:s=null,children:n}){const{can:e}=a();return t?e(t)?r.jsx(r.Fragment,{children:n}):r.jsx(r.Fragment,{children:s}):r.jsx(r.Fragment,{children:n})}export{u as P};
