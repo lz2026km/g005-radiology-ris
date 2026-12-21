@@ -1,0 +1,1 @@
+import{g as e,a,b as s,c as t,d as o,s as r,e as n}from"./medicalDataGen-Cu4-hl0i.js";import"./index-ChL3UECY.js";r(74565);const c=a(800,6),P=s(1e4,180,74565),_=e(500,180);n(300,180);const g=o(400,180),i=t(180);export{g as C,c as D,P as E,_ as Q,i as a};
