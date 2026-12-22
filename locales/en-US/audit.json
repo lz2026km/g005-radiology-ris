@@ -1,7 +1,0 @@
-{
-  "title": "Audit Chain",
-  "verify": "Verify Integrity",
-  "verifyOk": "Audit chain is valid",
-  "verifyFail": "Audit chain broken",
-  "export": "Export"
-}

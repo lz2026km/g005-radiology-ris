@@ -1,9 +1,0 @@
-{
-  "title": "Philips IntelliSpace Integration",
-  "aeTitle": "AE Title",
-  "host": "Host",
-  "port": "Port",
-  "hangingProtocol": "Hanging Protocol",
-  "priorityTag": "Priority Tag",
-  "healthCheck": "Health Check"
-}

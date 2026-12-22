@@ -1,9 +1,0 @@
-{
-  "title": "Siemens syngo Integration",
-  "aeTitle": "AE Title",
-  "host": "Host",
-  "port": "Port",
-  "hangingProtocol": "Hanging Protocol",
-  "criticalFinding": "Critical Finding",
-  "transferSyntax": "Transfer Syntax"
-}

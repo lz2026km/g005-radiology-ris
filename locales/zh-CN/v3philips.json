@@ -1,9 +1,0 @@
-{
-  "title": "Philips IntelliSpace 集成",
-  "aeTitle": "AE Title",
-  "host": "主机地址",
-  "port": "端口",
-  "hangingProtocol": "挂片协议",
-  "priorityTag": "优先级标签",
-  "healthCheck": "健康检查"
-}
